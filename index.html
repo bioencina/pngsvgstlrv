@@ -1,0 +1,580 @@
+<section style="
+max-width:1200px;
+margin:auto;
+padding:30px;
+font-family:Arial,sans-serif;
+">
+
+<h2 style="
+background:#1e3a5f;
+color:white;
+padding:18px;
+border-radius:15px;
+text-align:center;
+font-size:34px;
+">
+Tipos de archivos digitales, impresión 3D y realidad virtual
+</h2>
+
+<p style="
+font-size:20px;
+background:#e3f2fd;
+padding:20px;
+border-radius:15px;
+line-height:1.8;
+">
+En este proyecto vamos a aprender cómo trabajan los sistemas digitales reales.
+Diseñaremos objetos en 3D, prepararemos archivos para impresión,
+crearemos códigos QR y visualizaremos nuestros modelos en realidad virtual y realidad aumentada desde el móvil.
+</p>
+
+<!-- FLUJO -->
+
+<div style="
+background:#263238;
+color:white;
+padding:20px;
+border-radius:15px;
+font-size:22px;
+margin-top:25px;
+text-align:center;
+font-weight:bold;
+">
+
+PNG / JPG → SVG → Tinkercad → STL → Creality Print → GCODE → Impresora 3D → Sketchfab → QR → Móvil VR/AR
+
+</div>
+
+<!-- GRID -->
+
+<div class="grid" style="
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+margin-top:35px;
+">
+
+<!-- PNG -->
+
+<div style="
+background:#ffffff;
+border-top:12px solid #1976d2;
+border-radius:18px;
+padding:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+">
+
+<h3 style="color:#1976d2;font-size:28px;">PNG / JPG</h3>
+
+<svg viewBox="0 0 220 150" style="width:100%;background:white;border-radius:12px;">
+
+<rect x="25" y="20" width="170" height="100"
+fill="#fff"
+stroke="#333"
+stroke-width="3"/>
+
+<g>
+<rect x="45" y="40" width="15" height="15" fill="#1976d2"/>
+<rect x="60" y="40" width="15" height="15" fill="#1976d2"/>
+<rect x="75" y="40" width="15" height="15" fill="#64b5f6"/>
+<rect x="90" y="40" width="15" height="15" fill="#fff176"/>
+<rect x="105" y="40" width="15" height="15" fill="#fff176"/>
+
+<rect x="45" y="55" width="15" height="15" fill="#1976d2"/>
+<rect x="60" y="55" width="15" height="15" fill="#64b5f6"/>
+<rect x="75" y="55" width="15" height="15" fill="#fff176"/>
+<rect x="90" y="55" width="15" height="15" fill="#ff9800"/>
+<rect x="105" y="55" width="15" height="15" fill="#fff176"/>
+
+<rect x="45" y="70" width="15" height="15" fill="#4caf50"/>
+<rect x="60" y="70" width="15" height="15" fill="#4caf50"/>
+<rect x="75" y="70" width="15" height="15" fill="#81c784"/>
+<rect x="90" y="70" width="15" height="15" fill="#4caf50"/>
+<rect x="105" y="70" width="15" height="15" fill="#2e7d32"/>
+</g>
+
+<text x="35" y="140" font-size="15">
+Imagen formada por píxeles
+</text>
+
+</svg>
+
+<p><strong>¿Cómo guarda la información?</strong></p>
+
+<p>
+La imagen está formada por pequeños cuadrados de color llamados píxeles.
+</p>
+
+<p><strong>¿Para qué se utiliza?</strong></p>
+
+<ul>
+<li>Fotografías</li>
+<li>Capturas de pantalla</li>
+<li>QR descargados desde Canva</li>
+<li>Imágenes de internet</li>
+</ul>
+
+<p><strong>Software asociado</strong></p>
+
+<ul>
+<li>Canva</li>
+<li>GIMP</li>
+<li>Paint</li>
+</ul>
+
+<div style="
+background:#1976d2;
+color:white;
+padding:10px;
+border-radius:10px;
+font-weight:bold;
+margin-top:15px;
+">
+PNG → SVG
+</div>
+
+</div>
+
+<!-- SVG -->
+
+<div style="
+background:#ffffff;
+border-top:12px solid #43a047;
+border-radius:18px;
+padding:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+">
+
+<h3 style="color:#43a047;font-size:28px;">SVG</h3>
+
+<svg viewBox="0 0 220 150" style="width:100%;background:white;border-radius:12px;">
+
+<rect x="25" y="20" width="170" height="100"
+fill="#fff"
+stroke="#333"
+stroke-width="3"/>
+
+<circle cx="75" cy="70" r="28"
+fill="#90caf9"
+stroke="#1565c0"
+stroke-width="4"/>
+
+<rect x="105" y="45" width="55" height="50"
+fill="#a5d6a7"
+stroke="#2e7d32"
+stroke-width="4"/>
+
+<polygon points="105,95 132,35 160,95"
+fill="#ffcc80"
+stroke="#ef6c00"
+stroke-width="4"/>
+
+<line x1="40" y1="110"
+x2="180" y2="110"
+stroke="#8e24aa"
+stroke-width="5"/>
+
+<text x="35" y="140" font-size="15">
+Figuras geométricas
+</text>
+
+</svg>
+
+<p><strong>¿Cómo guarda la información?</strong></p>
+
+<p>
+El archivo guarda líneas, curvas y figuras matemáticas.
+No utiliza píxeles.
+</p>
+
+<p><strong>¿Para qué se utiliza?</strong></p>
+
+<ul>
+<li>Logos</li>
+<li>Siluetas</li>
+<li>Relieves para impresión 3D</li>
+<li>QR para Tinkercad</li>
+</ul>
+
+<p><strong>Software asociado</strong></p>
+
+<ul>
+<li>Tinkercad</li>
+<li>Inkscape</li>
+<li>QR Code Monkey</li>
+</ul>
+
+<div style="
+background:#43a047;
+color:white;
+padding:10px;
+border-radius:10px;
+font-weight:bold;
+margin-top:15px;
+">
+PNG → SVG → Tinkercad
+</div>
+
+</div>
+
+<!-- STL -->
+
+<div style="
+background:#ffffff;
+border-top:12px solid #607d8b;
+border-radius:18px;
+padding:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+">
+
+<h3 style="color:#607d8b;font-size:28px;">STL</h3>
+
+<svg viewBox="0 0 220 150" style="width:100%;background:white;border-radius:12px;">
+
+<rect x="25" y="20" width="170" height="100"
+fill="#fff"
+stroke="#333"
+stroke-width="3"/>
+
+<polygon points="110,35 55,105 165,105"
+fill="#cfd8dc"
+stroke="#263238"
+stroke-width="3"/>
+
+<line x1="110" y1="35" x2="110" y2="105"
+stroke="#607d8b"
+stroke-width="2"/>
+
+<line x1="55" y1="105" x2="110" y2="70"
+stroke="#607d8b"
+stroke-width="2"/>
+
+<line x1="165" y1="105" x2="110" y2="70"
+stroke="#607d8b"
+stroke-width="2"/>
+
+<circle cx="110" cy="35" r="4" fill="#d32f2f"/>
+<circle cx="55" cy="105" r="4" fill="#d32f2f"/>
+<circle cx="165" cy="105" r="4" fill="#d32f2f"/>
+
+<text x="35" y="140" font-size="15">
+Modelo formado por triángulos
+</text>
+
+</svg>
+
+<p><strong>¿Cómo guarda la información?</strong></p>
+
+<p>
+Divide el objeto en miles de pequeños triángulos para representar su forma 3D.
+</p>
+
+<p><strong>¿Para qué se utiliza?</strong></p>
+
+<ul>
+<li>Impresión 3D</li>
+<li>Sketchfab</li>
+<li>Modelos 3D</li>
+</ul>
+
+<p><strong>Software asociado</strong></p>
+
+<ul>
+<li>Tinkercad</li>
+<li>Creality Print</li>
+<li>Sketchfab</li>
+</ul>
+
+<div style="
+background:#607d8b;
+color:white;
+padding:10px;
+border-radius:10px;
+font-weight:bold;
+margin-top:15px;
+">
+Tinkercad → STL
+</div>
+
+</div>
+
+<!-- GCODE -->
+
+<div style="
+background:#ffffff;
+border-top:12px solid #263238;
+border-radius:18px;
+padding:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+">
+
+<h3 style="color:#263238;font-size:28px;">GCODE</h3>
+
+<svg viewBox="0 0 220 150" style="width:100%;background:white;border-radius:12px;">
+
+<rect x="25" y="20" width="170" height="100"
+rx="8"
+fill="#263238"/>
+
+<text x="40" y="45" font-size="13" fill="#ffffff">
+G1 X20 Y30
+</text>
+
+<text x="40" y="65" font-size="13" fill="#ffffff">
+G1 Z0.2
+</text>
+
+<text x="40" y="85" font-size="13" fill="#ffffff">
+M104 S200
+</text>
+
+<text x="40" y="105" font-size="13" fill="#ffffff">
+G1 E5
+</text>
+
+<text x="35" y="140" font-size="15">
+Instrucciones para la impresora
+</text>
+
+</svg>
+
+<p><strong>¿Cómo guarda la información?</strong></p>
+
+<p>
+Guarda instrucciones de movimiento, temperatura y extrusión para la impresora 3D.
+</p>
+
+<p><strong>¿Para qué se utiliza?</strong></p>
+
+<ul>
+<li>Controlar la impresora</li>
+<li>Definir movimientos</li>
+<li>Preparar impresión</li>
+</ul>
+
+<p><strong>Software asociado</strong></p>
+
+<ul>
+<li>Creality Print</li>
+</ul>
+
+<div style="
+background:#263238;
+color:white;
+padding:10px;
+border-radius:10px;
+font-weight:bold;
+margin-top:15px;
+">
+STL → Creality Print → GCODE
+</div>
+
+</div>
+
+<!-- QR -->
+
+<div style="
+background:#ffffff;
+border-top:12px solid #f57c00;
+border-radius:18px;
+padding:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+">
+
+<h3 style="color:#f57c00;font-size:28px;">QR</h3>
+
+<svg viewBox="0 0 220 150" style="width:100%;background:white;border-radius:12px;">
+
+<rect x="60" y="20" width="90" height="90"
+fill="#fff"
+stroke="#111"
+stroke-width="3"/>
+
+<rect x="70" y="30" width="20" height="20" fill="#111"/>
+<rect x="120" y="30" width="20" height="20" fill="#111"/>
+<rect x="70" y="80" width="20" height="20" fill="#111"/>
+<rect x="100" y="60" width="10" height="10" fill="#111"/>
+<rect x="115" y="75" width="10" height="10" fill="#111"/>
+<rect x="130" y="60" width="10" height="10" fill="#111"/>
+<rect x="95" y="90" width="10" height="10" fill="#111"/>
+<rect x="120" y="95" width="10" height="10" fill="#111"/>
+
+<text x="35" y="140" font-size="15">
+Guarda una dirección web
+</text>
+
+</svg>
+
+<p><strong>¿Cómo guarda la información?</strong></p>
+
+<p>
+Usa cuadrados negros y blancos para almacenar datos binarios.
+</p>
+
+<p><strong>¿Para qué se utiliza?</strong></p>
+
+<ul>
+<li>Abrir Sketchfab</li>
+<li>Ver modelos 3D</li>
+<li>Acceder desde el móvil</li>
+</ul>
+
+<p><strong>Software asociado</strong></p>
+
+<ul>
+<li>Canva</li>
+<li>QR Code Monkey</li>
+</ul>
+
+<div style="
+background:#f57c00;
+color:white;
+padding:10px;
+border-radius:10px;
+font-weight:bold;
+margin-top:15px;
+">
+QR PNG → SVG → Tinkercad
+</div>
+
+</div>
+
+</div>
+
+<!-- REALIDAD VIRTUAL -->
+
+<div style="
+margin-top:45px;
+background:#ede7f6;
+border-left:12px solid #7b1fa2;
+padding:30px;
+border-radius:18px;
+">
+
+<h2 style="color:#7b1fa2;font-size:36px;">
+Realidad Virtual y Realidad Aumentada
+</h2>
+
+<p style="font-size:20px;line-height:1.9;">
+La realidad virtual (VR) es una tecnología que permite visualizar objetos y escenarios digitales en tres dimensiones como si estuviéramos dentro de ellos.
+</p>
+
+<p style="font-size:20px;line-height:1.9;">
+Utilizando gafas VR o el propio móvil, podemos movernos alrededor de un objeto, observarlo desde distintos ángulos e interactuar con él.
+</p>
+
+<p style="font-size:20px;line-height:1.9;">
+La realidad aumentada (AR) mezcla el mundo real con objetos digitales. Por ejemplo, podemos apuntar con la cámara del móvil a una mesa y ver sobre ella un modelo 3D digital.
+</p>
+
+<div style="
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:25px;
+">
+
+<div style="
+background:white;
+padding:18px;
+border-radius:15px;
+">
+<h3 style="color:#1976d2;">Educación</h3>
+<p>
+Permite estudiar objetos y escenarios en 3D de forma interactiva.
+</p>
+</div>
+
+<div style="
+background:white;
+padding:18px;
+border-radius:15px;
+">
+<h3 style="color:#43a047;">Arquitectura</h3>
+<p>
+Los arquitectos pueden recorrer edificios antes de construirlos.
+</p>
+</div>
+
+<div style="
+background:white;
+padding:18px;
+border-radius:15px;
+">
+<h3 style="color:#f57c00;">Medicina</h3>
+<p>
+Se utiliza para entrenar operaciones y estudiar órganos en 3D.
+</p>
+</div>
+
+<div style="
+background:white;
+padding:18px;
+border-radius:15px;
+">
+<h3 style="color:#d32f2f;">Videojuegos</h3>
+<p>
+Los jugadores pueden entrar en mundos virtuales inmersivos.
+</p>
+</div>
+
+<div style="
+background:white;
+padding:18px;
+border-radius:15px;
+">
+<h3 style="color:#7b1fa2;">Diseño e impresión 3D</h3>
+<p>
+Podemos visualizar nuestros modelos antes de imprimirlos.
+</p>
+</div>
+
+<div style="
+background:white;
+padding:18px;
+border-radius:15px;
+">
+<h3 style="color:#00897b;">Museos y exposiciones</h3>
+<p>
+Los visitantes pueden escanear QR y visualizar piezas digitales.
+</p>
+</div>
+
+</div>
+
+<div style="
+margin-top:30px;
+background:white;
+padding:25px;
+border-radius:15px;
+">
+
+<h3 style="color:#7b1fa2;font-size:30px;">
+¿Qué vamos a realizar nosotros?
+</h3>
+
+<p style="font-size:20px;line-height:1.9;">
+En este proyecto vamos a diseñar un objeto en Tinkercad, imprimirlo en 3D y subirlo a Sketchfab.
+</p>
+
+<p style="font-size:20px;line-height:1.9;">
+Después generaremos un código QR con el enlace del modelo y lo imprimiremos sobre el propio objeto.
+</p>
+
+<p style="font-size:20px;line-height:1.9;">
+Cuando escaneemos el QR con el móvil podremos:
+</p>
+
+<ul style="font-size:20px;line-height:2;">
+<li>Visualizar el modelo 3D.</li>
+<li>Girar el objeto.</li>
+<li>Acercarlo o alejarlo.</li>
+<li>Verlo en realidad virtual o aumentada.</li>
+<li>Compartir el modelo con otras personas.</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
